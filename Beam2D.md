@@ -1,0 +1,1 @@
+![Wiii Beam2D](https://github.com/ciklamini/GFdataset/blob/main/pics/Beam2D_weights_init_03.png)

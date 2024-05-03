@@ -48,4 +48,5 @@ jakých datech byla testována „chyba“?
 ## ad10.) V souvislosti s kapitolou „6.6 Results Discussion“: Ukázal se nějaký přínos/význam
 modelovat GNN na základě sítě kopírující MKP model?
 ## ad11.) Strana 123, kapitola 7 „Conclusion“: Co znamená „DTHMFG“ a „DTFMG“?
+Tohle je jedoduse nedodana zkratka kompilujici cely nazev metodologie Digital Twin Hybridly Modelled 
 

@@ -6,12 +6,17 @@ mathematical tools in the form of Poisson's and Boundary condition problems.”
 L^-1 * f. Fakt je ten, že vůbec nerozumím zápisu Lu=f, kde L je Laplaceova matice.
 4. Kde je v práci uveden „pseudo-algoritmus 4“ zmiňovaný na straně 52 na konci
 odstavce 3.5?
-5. Tabulka 6.1 na straně 89: Odchylka má podle obrázku 6.1 jednotku MPa, která není
+
+5. Tabulka 6.1 na straně 89: 
+Odchylka má podle obrázku 6.1 jednotku MPa, která není
 v tabulce uvedena. Zajímavější však je porovnání s absolutní hodnotou
-porovnávané veličiny. Jaká je hodnota y_i pro uvedenou hodnotu max (Y_i-y_i)?
+porovnávané veličiny. Jaká je hodnota $y_i$ pro uvedenou hodnotu max (Y_i-y_i)?
+
 6. Paragraf 6.1 by si zasloužil podrobnější popis analyzovaných dat. Demonstruje se
 zde statistika dat (odchylky RMAXSE). Mohl by disertant vysvětlit, jak byly tyto
 soubory dat získány?
+\url 
+
 7. Prosím o přesné vysvětlení významu grafu na pravé straně obrázku 6.19. Veličina e
 je chyba, rozptyl (variance), nebo směrodatná odchylka (standard deviation)?
 8. Pro Fibonacciho spirálu a „Plane“ MLR regrese vůbec nefunguje. Zatímco pro

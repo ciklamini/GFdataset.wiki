@@ -22,3 +22,7 @@ jakých datech byla testována „chyba“?
 10. V souvislosti s kapitolou „6.6 Results Discussion“: Ukázal se nějaký přínos/význam
 modelovat GNN na základě sítě kopírující MKP model?
 11. Strana 123, kapitola 7 „Conclusion“: Co znamená „DTHMFG“ a „DTFMG“?
+
+## ad1) Poisson okrajova podminka 
+Je to docela mimo kontext u me 
+[Poissons Boundary ](https://en.wikipedia.org/wiki/Poisson_boundary)

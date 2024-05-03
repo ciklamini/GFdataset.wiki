@@ -22,10 +22,9 @@ je chyba, rozptyl (variance), nebo směrodatná odchylka (standard deviation)?
 8. Pro Fibonacciho spirálu a „Plane“ MLR regrese vůbec nefunguje. Zatímco pro
 nosníky fungovala výborně, jak si to vysvětlujete?
 9. Dataset trening
-Strana 110, Trénink: Zajímalo by mě, na jakých datech probíhal trénink. A na
-jakých datech byla testována „chyba“?
+Strana 110, Trénink: Zajímalo by mě, na jakých datech probíhal trénink. A najakých datech byla testována „chyba“?
 
-![Dataset Beam2D](https://github.com/ciklamini/GFdataset/blob/main/pics/datasets/data_insight_Beam2D.gif)
+
 10. V souvislosti s kapitolou „6.6 Results Discussion“: Ukázal se nějaký přínos/význam
 modelovat GNN na základě sítě kopírující MKP model?
 11. Strana 123, kapitola 7 „Conclusion“: Co znamená „DTHMFG“ a „DTFMG“?
@@ -52,6 +51,7 @@ je chyba, rozptyl (variance), nebo směrodatná odchylka (standard deviation)?
 nosníky fungovala výborně, jak si to vysvětlujete?
 ## 9.) Strana 110, Trénink: Zajímalo by mě, na jakých datech probíhal trénink. A na
 jakých datech byla testována „chyba“?
+![Dataset Beam2D](https://github.com/ciklamini/GFdataset/blob/main/pics/datasets/data_insight_Beam2D.gif)
 ## ad10.) V souvislosti s kapitolou „6.6 Results Discussion“: Ukázal se nějaký přínos/význam
 modelovat GNN na základě sítě kopírující MKP model?
 ## ad11.) Strana 123, kapitola 7 „Conclusion“: Co znamená „DTHMFG“ a „DTFMG“?

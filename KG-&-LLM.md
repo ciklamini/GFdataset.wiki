@@ -1,0 +1,1 @@
+Knowledge graph as [Backbone of LLM](https://neo4j.com/blog/knowledge-graph-vs-vectordb-for-retrieval-augmented-generation/) to avoid hallucination.

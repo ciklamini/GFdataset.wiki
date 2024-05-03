@@ -35,8 +35,8 @@ Je to docela mimo kontext u me
 
 ## ad2) Mohl by disertant vysvětlit význam následující věty? “The primary keys are mathematical tools in the form of Poisson's and Boundary condition problems.”
 
-## ad3.) Jaká je souvislost mezi vztahy (3.19) a (3.20)? (3.20) asi nelze vyjádřit jako u = -
-L^-1 * f. Fakt je ten, že vůbec nerozumím zápisu Lu=f, kde L je Laplaceova matice.
+## ad3.) Jaká je souvislost mezi vztahy (3.19) a (3.20)? (3.20) asi nelze vyjádřit jako $u = -L^-1 * f$. 
+Fakt je ten, že vůbec nerozumím zápisu Lu=f, kde L je Laplaceova matice.
 ## ad4.) Kde je v práci uveden „pseudo-algoritmus 4“ zmiňovaný na straně 52 na konci
 odstavce 3.5?
 ## ad5.) Tabulka 6.1 na straně 89: Odchylka má podle obrázku 6.1 jednotku MPa, která není

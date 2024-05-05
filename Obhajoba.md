@@ -60,8 +60,13 @@ jakých datech byla testována „chyba“?
 
 ![Beam3d](https://github.com/ciklamini/GFdataset/blob/main/pics/datasets/data_insight_Beam3D.gif)
 
-## ad10.) V souvislosti s kapitolou „6.6 Results Discussion“: Ukázal se nějaký přínos/význam
+## ad10.) Vyznam a prinos
+Spociva v lepsim zachyceni velkych modelu a siti
+ V souvislosti s kapitolou „6.6 Results Discussion“: Ukázal se nějaký přínos/význam
 modelovat GNN na základě sítě kopírující MKP model?
-## ad11.) Strana 123, kapitola 7 „Conclusion“: Co znamená „DTHMFG“ a „DTFMG“?
+
+## ad11.) DTHMFG
+Strana 123, kapitola 7 „Conclusion“: Co znamená „DTHMFG“ a „DTFMG“?
+
 Tohle je jedoduse nedodana zkratka kompilujici cely nazev metodologie Digital Twin Hybridly Modelled 
 

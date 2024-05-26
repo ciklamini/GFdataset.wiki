@@ -1,3 +1,14 @@
+# clenove
+<html><body>
+<!--StartFragment--><div class="aju"><div class="aCi"><img id=":171_1-e" name=":171" src="https://lh3.googleusercontent.com/cm/AGPWSu-vzRq3MPnA2j8dyeYKF4K1zmFTT15WgVnXFZsJ18fVq6C2WHadhzEAkQiebNxitI0h_g=s40-p" class="ajn" style="background-color: #cccccc" jid="milan.hofreiter@fs.cvut.cz" data-hovercard-id="milan.hofreiter@fs.cvut.cz" data-name="Milan Hofreiter" aria-hidden="true"></div></div><div class="gs"><div class="gE iv gt">
+Milan Hofreiter | Milan Hofreiter
+-- | --
+Milan Hofreiter
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
 # Mares 
 1. Co znamená termín Poisson boundary“ na straně 35?
 2. Mohl by disertant vysvětlit význam následující věty? “The primary keys are

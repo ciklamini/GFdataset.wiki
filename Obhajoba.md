@@ -1,14 +1,11 @@
 # clenove
-<html><body>
-<!--StartFragment--><div class="aju"><div class="aCi"><img id=":171_1-e" name=":171" src="https://lh3.googleusercontent.com/cm/AGPWSu-vzRq3MPnA2j8dyeYKF4K1zmFTT15WgVnXFZsJ18fVq6C2WHadhzEAkQiebNxitI0h_g=s40-p" class="ajn" style="background-color: #cccccc" jid="milan.hofreiter@fs.cvut.cz" data-hovercard-id="milan.hofreiter@fs.cvut.cz" data-name="Milan Hofreiter" aria-hidden="true"></div></div><div class="gs"><div class="gE iv gt">
-Milan Hofreiter | Milan Hofreiter
--- | --
-Milan Hofreiter
 
-</div></div><!--EndFragment-->
-</body>
-</html>
-
+## Vedouci komise 
+* [prof. Ing. Milan Hofreiter, CSc.](http://users.fs.cvut.cz/~hofremil/)
+## Oponenti 
+* [prof. Ing. Dagmar Janáčová, CSc. ](https://fai.utb.cz/contacts/prof-ing-dagmar-janacova-csc/)https://fai.utb.cz/contacts/prof-ing-dagmar-janacova-csc/
+* [https://www.tuke.sk/wps/portal/tuke/university/organizacna-struktura-tuke/prorektor-pre-zahranicne-vztahy/prorektor-pre-zahranicne-vztahy/!ut/p/z1/hc_fCoIwFAbwZ_EBZEedf7pcCZZsppVlu4kRpqOaMiTIp2-Et9m5O_D7Dt9BHFWIK_GSjRhkp8TD7GceXIKFA4mHgQENlkAoziJWUijWHjp9AfwYAojP59N_wDRwNVuxBvFeDK0t1a1DVa87Xd-HTtu9ru1RtFooeVW1_RoH0b5NLT53GMJwAtjBxMEGJOEuBrIoSncfHR2IvAlQ4mM3NWAbBS6QfHPIYszyzIcJzPzeP6uR3vYbSSzrA4jp-ss!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL2Vu/](prof. Ing. Ján Piteľ, PhD.)
+[doc. Ing. Tomáš Mareš, Ph.D.](https://usermap.cvut.cz/profile/781e6a44-d7b2-4fd2-8172-b951bc0ea605)
 # Mares 
 1. Co znamená termín Poisson boundary“ na straně 35?
 2. Mohl by disertant vysvětlit význam následující věty? “The primary keys are

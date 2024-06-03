@@ -1,5 +1,3 @@
-# clenove
-
 ## Vedouci komise 
 * [prof. Ing. Jan Náhlík, CSc. , CSc.](https://telefony.vscht.cz/cs/Person/111)
 
@@ -16,6 +14,17 @@
 ## prof. Janacova 
 
 ## prof. Pitel
+
+## Mares 
+1. Co znamená termín Poisson boundary“ na straně 35?
+2. Mohl by disertant vysvětlit význam následující věty? “The primary keys are
+mathematical tools in the form of Poisson's and Boundary condition problems.”
+3. Jaká je souvislost mezi vztahy (3.19) a (3.20)? (3.20) asi nelze vyjádřit jako 
+$u = -L^-1 * f$.
+Fakt je ten, že vůbec nerozumím zápisu $Lu=f$, kde $L$ je Laplaceova matice.
+4. Kde je v práci uveden „pseudo-algoritmus 4“ zmiňovaný na straně 52 na konci
+odstavce 3.5?
+
 
 
 

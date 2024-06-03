@@ -10,15 +10,14 @@
 ## Clenove
 
 * [prof. Ing. Milan Hofreiter, CSc.](http://users.fs.cvut.cz/~hofremil/)
+* [doc. Ing. Ivo Bukovský, Ph.D.](https://usermap.cvut.cz/profile/724851d8-c816-42f5-b16a-ebcbc6e5a4dc)
 
 # Otazky
 ## prof. Janacova 
 
 ## prof. Pitel
 
-1. Page 85: It would be fine to explain in more details Table 5.2. ()
-2. Page 125: What is difference between “DTFMG” and “DTHMFG”?
-3. You use the term Digital Twin in the thesis. What about Digital Shadow?
+
 
 
 

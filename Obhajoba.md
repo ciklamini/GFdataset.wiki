@@ -15,7 +15,7 @@
 
 ## prof. Pitel
 
-## Mares 
+## [doc. Mares](https://github.com/ciklamini/GFdataset/wiki/Otazky:-Mares) 
 1. Co znamená termín Poisson boundary“ na straně 35?
 2. Mohl by disertant vysvětlit význam následující věty? “The primary keys are
 mathematical tools in the form of Poisson's and Boundary condition problems.”

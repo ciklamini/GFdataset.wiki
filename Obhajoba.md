@@ -1,7 +1,7 @@
 # clenove
 
 ## Vedouci komise 
-* [prof. Ing. Milan Hofreiter, CSc.](http://users.fs.cvut.cz/~hofremil/)
+* [prof. Ing. Jan Náhlík, CSc. , CSc.](https://telefony.vscht.cz/cs/Person/111)
 
 ## Oponenti 
 * [prof. Ing. Dagmar Janáčová, CSc.](https://fai.utb.cz/contacts/prof-ing-dagmar-janacova-csc/)https://fai.utb.cz/contacts/prof-ing-dagmar-janacova-csc/

@@ -3,12 +3,20 @@ Jupijajej
 
 
 ## Intro
-Vyvinuti kvalitniho a duveryhodneho fyzikalniho modelu modelu reprezentujici dany urcity system je casto velmi narocny proces. 
-Vetsinou/temer vzdy/ 
+Vyvinuti kvalitniho, duveryhodneho fyzikalniho  modelu reprezentujici urcity fenomen pozorovaneho systemu je velmi obvykle narocny proces. 
+Do takto vytvoreneho modelu je investovan cas znalosti a um vyuzivat urcite simulacni prostredi. # Vetsinou/temer vzdy/ 
+
+Dobry den jmenuji se Marek Ciklamini a v nasledujicich 
 To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je v teorii dotazena touto praci 
 
+Hybridni modelovanu 
+
 ## Preprocessing 
+
 ### FEM 
+-FEM je samozrejme pripravit model a extrahovat z nej veskere informace. 
+-- musi byt dobre diskretizovany samozrejme jemne 
+-- 
 
 ### G...
 Intro:

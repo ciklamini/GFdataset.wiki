@@ -14,9 +14,10 @@ Hybridni modelovanu
 ## Preprocessing 
 
 ### FEM 
--FEM je samozrejme pripravit model a extrahovat z nej veskere informace. 
--- musi byt dobre diskretizovany samozrejme jemne 
--- 
+* FEM je samozrejme pripravit model a extrahovat z nej veskere informace. 
+* musi byt dobre diskretizovany samozrejme jemne 
+* Jelikoz neexistuje nic takoveho, bylo potreba tento dataset vytvorit 
+* respektive do nedavna neexistovalo, stavajici stav neznam 
 
 ### G...
 Intro:

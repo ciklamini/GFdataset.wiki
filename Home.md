@@ -2,7 +2,7 @@ Welcome to the GFdataset wiki!
 Jupijajej
 
 
-## Intro
+# Intro
 Vyvinuti kvalitniho, duveryhodneho fyzikalniho  modelu reprezentujici urcity fenomen pozorovaneho systemu je velmi obvykle narocny proces. 
 Do takto vytvoreneho modelu je investovan cas znalosti a um vyuzivat urcite simulacni prostredi. # Vetsinou/temer vzdy/ 
 
@@ -11,7 +11,7 @@ To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je
 
 Hybridni modelovanu 
 
-## Preprocessing 
+# Preprocessing 
 
 ### FEM 
 * FEM je samozrejme pripravit model a extrahovat z nej veskere informace. 
@@ -24,11 +24,22 @@ Intro:
 Message: 
 Zaver: V dokumentacich softwaru nic neni dostupne, na prvni pohled a hloubkova reserse proto z hlediska cile nemela smysl. Lepsi si bylo naprogramovat svoje jednodeuche alogoritmy 
 
-## Processing 
+# Processing 
 
-## Postprocessing 
+## Experimenty 
+
+
+
+# Postprocessing 
+
+
 Jelikoz toto tema neni (respektive ted uz se mozna vse formuje jinak )
 bylo potreba navrhnout nejake metriky a nastroje 
+## Metriky 
+Uplne nebylo jasne jak to vyhodnocovat, standartni metriky v V dozorovanem strojovem uceni jsou udelany tak aby popsali treba obrazek, vetu 
 
+* Heteroskedacita: Ja potreboval aby ze optimalizovalo tak, aby nejvetsi odchylka byla minimalizovana 
+* 
+* 
 
-## Zaver 
+# Zaver 

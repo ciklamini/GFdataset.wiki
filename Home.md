@@ -32,14 +32,17 @@ Zaver: V dokumentacich softwaru nic neni dostupne, na prvni pohled a hloubkova r
 
 # Postprocessing 
 
-
 Jelikoz toto tema neni (respektive ted uz se mozna vse formuje jinak )
-bylo potreba navrhnout nejake metriky a nastroje 
+bylo potreba navrhnout nejake metriky a nastroje
+
 ## Metriky 
 Uplne nebylo jasne jak to vyhodnocovat, standartni metriky v V dozorovanem strojovem uceni jsou udelany tak aby popsali treba obrazek, vetu 
 
 * Heteroskedacita: Ja potreboval aby ze optimalizovalo tak, aby nejvetsi odchylka byla minimalizovana 
-* 
-* 
+* Boxplot: Ukazani rozptylu
+* Ground truth Skutečná hodnota (Refencni)
 
 # Zaver 
+* navrzena prvotni metodologie 
+* navrzene nastroje pro zjisteni chovani 
+* realna aplikace samozrejme ukaze vic 

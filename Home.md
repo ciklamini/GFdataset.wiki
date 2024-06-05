@@ -19,6 +19,14 @@ Hybridni modelovanu
 * Jelikoz neexistuje nic takoveho, bylo potreba tento dataset vytvorit 
 * respektive do nedavna neexistovalo, stavajici stav neznam 
 
+
+Mejme premisu ze celkovy konecnoprvkovy model je validovany napriklad s merenim, tj. materialove vlastnosti nalazene a celkove model popisuje co pozorujeme
+
+Potom je jen potreba vyextrahovat v rovnomernem kroku vsechny zatezovaci stavy. 
+
+Obrazek beam a sensoru.
+
+
 ### G...
 Intro:
 Message: 

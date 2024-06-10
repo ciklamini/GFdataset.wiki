@@ -56,3 +56,41 @@ Uplne nebylo jasne jak to vyhodnocovat, standartni metriky v V dozorovanem stroj
 * navrzena prvotni metodologie 
 * navrzene nastroje pro zjisteni chovani 
 * realna aplikace samozrejme ukaze vic 
+
+
+GPT
+
+klíčové aspekty výzkumu týkající se digitálních dvojčat, konečnoprvkových simulací a grafových neuronových sítí.
+1. Úvod
+
+    Představení tématu: Krátce představte, co je digitální dvojče a proč je relevantní pro mechanické struktury.
+    Relevance a motivace: Diskutujte o důležitosti hybridního modelování v inženýrství a průmyslu.
+    Výzkumné otázky a cíle: Uveďte hlavní výzkumné otázky, které vaše práce adresuje, a cíle, kterých jste chtěli dosáhnout.
+
+2. Teoretický přehled a literární přehled
+
+    Digitální dvojče: Vysvětlete koncept digitálního dvojčete a jeho aplikace.
+    Konečnoprvkové simulace (FEM): Poskytněte přehled o metodě konečných prvků a její důležitosti v modelování mechanických struktur.
+    Grafové neuronové sítě (GNN): Představte základní principy grafových neuronových sítí a jejich výhody pro modelování složitých struktur.
+    Identifikace mezery ve výzkumu: Diskutujte, kde současný výzkum selhává a jak vaše práce tyto mezery zaplňuje.
+
+3. Metodologie
+
+    Hybridní modelování: Popište, jak kombinujete konečnoprvkové simulace s grafovými neuronovými sítěmi.
+    Výzkumný design: Podrobně popište krok za krokem váš výzkumný design.
+    Metody sběru dat: Uveďte, jaké druhy dat jste použili a jak jste je získali.
+    Analýza dat: Popište metody analýzy dat a jak jste validovali své modely.
+
+4. Výsledky
+
+    Přehled klíčových výsledků: Představte nejdůležitější výsledky vašeho hybridního modelování.
+    Porovnání s existujícími metodami: Ukažte, jak vaše výsledky stojí ve srovnání s tradičními metodami.
+    Případové studie: Pokud máte případové studie, představte je a diskutujte jejich výsledky.
+
+5. Diskuse a závěr
+
+    Interpretace výsledků: Vysvětlete význam vašich výsledků v kontextu výzkumných otázek.
+    Dopady a přínosy: Diskutujte o praktických a teoretických důsledcích vašich zjištění.
+    Limitace studie: Uveďte omezení vaší studie a jak by mohla být překonána.
+    Budoucí výzkum: Navrhněte oblasti pro další výzkum.
+    Závěrečná slova: Shrňte klíčové body a zakončete svou prezentaci pozitivním a přesvědčivým závěrem.

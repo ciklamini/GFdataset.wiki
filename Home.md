@@ -6,7 +6,9 @@ Jupijajej
 Vyvinuti kvalitniho, duveryhodneho fyzikalniho  modelu reprezentujici urcity fenomen pozorovaneho systemu je velmi obvykle narocny proces. 
 Do takto vytvoreneho modelu je investovan cas znalosti a um vyuzivat urcite simulacni prostredi. # Vetsinou/temer vzdy/ 
 
-Dobry den jmenuji se Marek Ciklamini a v nasledujicich 
+Dobry den jmenuji se Marek Ciklamini a jsem autor disertacni prace kvuli ktere jsme se dnes zde sesli. #~ Presto
+Praci Na tema Digitalni Dvojce Mechanicke struktury vytvorene hybridnim modelovanim FEM a GNN  Vam v nasledujicich chvilkach predstavim v hlavnich 5. bodech.
+
 To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je v teorii dotazena touto praci 
 
 Hybridni modelovanu 

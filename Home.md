@@ -58,7 +58,7 @@ Uplne nebylo jasne jak to vyhodnocovat, standartni metriky v V dozorovanem stroj
 * realna aplikace samozrejme ukaze vic 
 
 
-#Kostra -----------------------------------------------------------------
+# Kostra 
 klíčové aspekty výzkumu týkající se digitálních dvojčat, konečnoprvkových simulací a grafových neuronových sítí.
 1. Úvod
 

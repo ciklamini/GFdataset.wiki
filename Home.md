@@ -22,7 +22,15 @@ Vysledky
 To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je v teorii dotazena touto praci \
 
 * Hybridni modelovani \
-* Grtafove Neuronove Site
+- existuje nespocet pohledu/zpusobu, #:D vse je momentalne hybridni \
+- fuze fyzikalniho a datove rizeneho modelovani \
+- setkal jsem simulace vs namerena data \
+- a pristup obdobny jak z teorie rizeni casto slouzi jako analogie pro ruzne delta modely\
+
+* Grafove Neuronove Site
+- prvni zminka 2016 takze velmi mlade odvetvi \
+- message passing jako analogie nejdulezitejsi \
+
 
 ## 2. Reserse 
 I kdyz je to castence "nudne" 

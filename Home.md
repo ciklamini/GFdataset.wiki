@@ -4,17 +4,33 @@ Jupijajej
 
 # Intro
 Vyvinuti kvalitniho, duveryhodneho fyzikalniho  modelu reprezentujici urcity fenomen pozorovaneho systemu je velmi obvykle narocny proces. 
-Do takto vytvoreneho modelu je investovan cas znalosti a um vyuzivat urcite simulacni prostredi. # Vetsinou/temer vzdy/ 
+Do takto vytvoreneho modelu jsou investovany ruzne zdroje cas znalosti a um vyuzivat urcite simulacni prostredi. # Vetsinou/temer vzdy/ 
 
 Dobry den jmenuji se Marek Ciklamini a jsem autor disertacni prace kvuli ktere jsme se dnes zde sesli. #~ Presto
+
 Praci Na tema Digitalni Dvojce Mechanicke struktury vytvorene hybridnim modelovanim FEM a GNN  Vam v nasledujicich chvilkach predstavim v hlavnich 5. bodech.
 
-To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je v teorii dotazena touto praci 
+V uvodu Vyticim hlavni pojmy 
+Literatni resersii poukazu na stav ktery byl a do jiste miry je stale aktualni 
+Predstavim celou navrzenou metodologii 
+Vysledky 
 
-Hybridni modelovanu 
 
-# Preprocessing 
+## 1. Uvod 
 
+* Digitalni Dvojce : proc je to dulezite \
+To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je v teorii dotazena touto praci \
+
+* Hybridni modelovani \
+* Grtafove Neuronove Site
+
+## 2. Reserse 
+I kdyz je to castence "nudne" 
+
+## 3. Metodologie 
+* 3.1 Priprave dat z FEM Preprocessing 
+* 3.2 Vytvoreni grafu 
+* 3.3 
 ### FEM 
 * FEM je samozrejme pripravit model a extrahovat z nej veskere informace. 
 * musi byt dobre diskretizovany samozrejme jemne 

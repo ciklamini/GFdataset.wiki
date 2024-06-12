@@ -33,7 +33,10 @@ To bylo prvni motivaci proc jsem vubec zacal formulovat hlavni hypotezu ktera je
 
 
 ## 2. Reserse 
-I kdyz je to castence "nudne" 
+je nezbytne uvezt urcite zdroje ktere primarne vedli k inspiraci 
+* dd plm jako dalsi milnik, a dt jako opravdu celistvejsi nahled i zh lediska dd* jako ruzne komponenty pro budovani arichitektury \
+* 
+
 
 ## 3. Metodologie 
 * 3.1 Priprave dat z FEM Preprocessing 

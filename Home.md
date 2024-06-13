@@ -65,8 +65,6 @@ Zaver: V dokumentacich softwaru nic neni dostupne, na prvni pohled a hloubkova r
 
 ## Experimenty 
 
-
-
 # Postprocessing 
 
 Jelikoz toto tema neni (respektive ted uz se mozna vse formuje jinak )
@@ -84,6 +82,17 @@ Uplne nebylo jasne jak to vyhodnocovat, standartni metriky v V dozorovanem stroj
 * navrzene nastroje pro zjisteni chovani 
 * realna aplikace samozrejme ukaze vic 
 
+
+Dámo a pánové, tímto bych chtěl uzavřít svou prezentaci. 
+Můj výzkum na téma digitálního dvojčete mechanické struktury hybridně modelované pomocí konečnoprvkových simulací a grafových neuronových sítí ukázal, že kombinace těchto technologií přináší specificky přístup k modelování a analýze ruznorodych struktur.
+
+Výsledky naznačují významné zlepšení přesnosti a efektivity, což má potenciál transformovat průmyslovou praxi a výzkum. I když před námi stojí další výzvy, věřím, že budoucí výzkum v této oblasti povede k ještě pokročilejším řešením.
+
+tohle kdy"? " Rád bych poděkoval svému vedoucímu, kolegům a me rodině za jejich nepřetržitou podporu. Děkuji také vám, vážené publikum, za vaši pozornost. Jsem nadšený z možností, které tento výzkum otevírá, a těším se na další diskusi. "
+
+Tu bych rad zapocal otazkama od oponentu: 
+profes. se pta na dve veci 
+profes. se pta na dve veci 
 
 # Kostra 
 klíčové aspekty výzkumu týkající se digitálních dvojčat, konečnoprvkových simulací a grafových neuronových sítí.

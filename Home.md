@@ -8,12 +8,12 @@ Do takto vytvoreneho modelu jsou investovany ruzne zdroje cas znalosti a um vyuz
 
 Dobry den jmenuji se Marek Ciklamini a jsem autor disertacni prace kvuli ktere jsme se dnes zde sesli. #~ Presto
 
-Praci Na tema Digitalni Dvojce Mechanicke struktury vytvorene hybridnim modelovanim FEM a GNN  Vam v nasledujicich chvilkach predstavim v hlavnich 5. bodech.
+Praci Na tema Digitalni Dvojce Mechanicke struktury vytvorene hybridnim modelovanim FEM a GNN  Vam v nasledujicich chvilkach predstavim v hlavnich peti bodech, ktere do jiste miry kopiruji strukturu disertacni praci.
 
-V uvodu Vyticim hlavni pojmy 
-Literatni resersii poukazu na stav ktery byl a do jiste miry je stale aktualni 
+Podivame se v uvodu na 
+Literatni resersii poukazu Vyticim hlavni pojmy  na stav ktery byl a do jiste miry je stale aktualni 
 Predstavim celou navrzenou metodologii 
-Vysledky 
+Vysledky Pripadovych studii
 
 
 ## 1. Uvod 
